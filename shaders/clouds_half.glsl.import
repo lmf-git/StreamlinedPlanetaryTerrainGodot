@@ -1,0 +1,14 @@
+[remap]
+
+importer="glsl"
+type="RDShaderFile"
+uid="uid://bsmipmwrvdfmr"
+path="res://.godot/imported/clouds_half.glsl-e859a7d257ec76ff2d2579f2576de566.res"
+
+[deps]
+
+source_file="res://shaders/clouds_half.glsl"
+dest_files=["res://.godot/imported/clouds_half.glsl-e859a7d257ec76ff2d2579f2576de566.res"]
+
+[params]
+
